@@ -1,1 +1,1 @@
-Welcome to the vag_door_indicator wiki!
+<a href="https://github.com/tomaskovacik/vag_door_indicator/wiki/Theory-of-operation"Theory of operation</a>
