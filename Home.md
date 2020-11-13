@@ -1,1 +1,1 @@
-<a href="https://github.com/tomaskovacik/vag_door_indicator/wiki/Theory-of-operation">Theory of operation</a>
+[Theory of operation](https://github.com/tomaskovacik/vag_door_indicator/wiki/Theory-of-operation)
