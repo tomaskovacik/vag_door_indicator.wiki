@@ -40,3 +40,5 @@ Do not raise the slave line Enable can also mean that the slave detected an erro
 There is one more option for data transfer in which the master raises the Enable line before starting the transfer and drops it only after the transfer of the entire packet.
 It is necessary to pause between bytes of approximately 80-100us. And also to pause at least 4-5ms between packets, especially if packets go on continuously.
 Unfortunately, in this mode, it is not possible to control the transmitted data. A slave may simply not accept the package, and the master will not know about it.
+
+Even more in [this source code](https://github.com/tomaskovacik/VAGFISWriter/blob/master/src/VAGFISWriter.cpp).
